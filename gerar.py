@@ -31,7 +31,7 @@ T = {
    apps="Nossos apps", site="Conhecer o app", loja="Baixar na App Store", breve="Em breve na App Store",
    pq="Como trabalhamos", p=[("Seus dados são seus", "Os apps funcionam offline e guardam tudo no aparelho ou no seu iCloud. Não pedimos cadastro."),
      ("Sem anúncios", "O que sustenta os apps é a assinatura opcional, não a sua atenção."),
-     ("Feito para durar", "Atualizações frequentes, em português, inglês e espanhol.")],
+     ("Feito para durar", "Atualizações frequentes e suporte direto com quem desenvolve.")],
    contato="Contato", ctxt="Dúvidas, sugestões ou suporte de qualquer um dos apps:", emp="Empresa"),
  "en": dict(arq="en.html", lang="en", titulo="Vareio Tecnologia — apps to organise your life",
    desc="Vareio Tecnologia builds iPhone apps that help you look after your routine, your nutrition and your money. Offline, no account, no ads.",
@@ -40,7 +40,7 @@ T = {
    apps="Our apps", site="About the app", loja="Download on the App Store", breve="Coming soon to the App Store",
    pq="How we work", p=[("Your data is yours", "The apps work offline and keep everything on your device or in your own iCloud. No sign-up."),
      ("No ads", "The apps are funded by an optional subscription, not by your attention."),
-     ("Built to last", "Frequent updates, in Portuguese, English and Spanish.")],
+     ("Built to last", "Frequent updates and direct support from the people who build them.")],
    contato="Contact", ctxt="Questions, suggestions or support for any of the apps:", emp="Company"),
  "es": dict(arq="es.html", lang="es", titulo="Vareio Tecnologia — apps para organizar tu vida",
    desc="Vareio Tecnologia crea apps para iPhone que ayudan a cuidar la rutina, la alimentación y el dinero. Sin conexión, sin cuenta y sin anuncios.",
@@ -49,7 +49,7 @@ T = {
    apps="Nuestras apps", site="Conocer la app", loja="Descargar en el App Store", breve="Próximamente en el App Store",
    pq="Cómo trabajamos", p=[("Tus datos son tuyos", "Las apps funcionan sin conexión y guardan todo en tu dispositivo o en tu iCloud. Sin registro."),
      ("Sin anuncios", "Las apps se sostienen con una suscripción opcional, no con tu atención."),
-     ("Hechas para durar", "Actualizaciones frecuentes, en portugués, inglés y español.")],
+     ("Hechas para durar", "Actualizaciones frecuentes y soporte directo de quienes las desarrollan.")],
    contato="Contacto", ctxt="Dudas, sugerencias o soporte de cualquiera de las apps:", emp="Empresa"),
 }
 CSS = """
