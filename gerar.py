@@ -10,7 +10,7 @@ APPS = [
       txt={"pt": "Sele contratos com você mesmo, cumpra as tarefas do dia e veja cada conquista virar um objeto numa sala 3D. Offline e sem conta.",
            "en": "Seal contracts with yourself, get the day's tasks done and watch each achievement become an object in a 3D hall. Offline, no account.",
            "es": "Sella contratos contigo mismo, cumple las tareas del día y mira cada logro convertirse en un objeto en una sala 3D. Sin conexión y sin cuenta."}),
- dict(id="nutri", nome="Vareio Nutri", site="https://ismaeldf.github.io/vareio-nutri/",
+ dict(id="nutri", nome="Vareio Nutri", site="https://vareioapp.github.io/vareio-nutri-site/",
       loja="https://apps.apple.com/app/id6769094756", pag={"pt": "", "en": "en.html", "es": "es.html"},
       tag={"pt": "Nutrição com controle de verdade", "en": "Nutrition with real control", "es": "Nutrición con control de verdad"},
       txt={"pt": "Calorias, macros, micronutrientes, jejum, água e medicamentos num app só, com uma nota diária que motiva a comer melhor. Offline e sem conta.",
