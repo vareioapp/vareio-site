@@ -4,7 +4,7 @@
 import html
 EMAIL = "vareioapp@gmail.com"
 APPS = [
- dict(id="quest", nome="Vareio Quest", site="https://ismaeldf.github.io/vareio-quest/",
+ dict(id="quest", nome="Vareio Quest", site="https://vareioapp.github.io/vareio-quest-site/",
       loja="https://apps.apple.com/app/id6814985636", pag={"pt": "", "en": "en.html", "es": "es.html"},
       tag={"pt": "Hábitos e metas em RPG", "en": "Habits and goals as an RPG", "es": "Hábitos y metas en RPG"},
       txt={"pt": "Sele contratos com você mesmo, cumpra as tarefas do dia e veja cada conquista virar um objeto numa sala 3D. Offline e sem conta.",
@@ -16,7 +16,7 @@ APPS = [
       txt={"pt": "Calorias, macros, micronutrientes, jejum, água e medicamentos num app só, com uma nota diária que motiva a comer melhor. Offline e sem conta.",
            "en": "Calories, macros, micronutrients, fasting, water and medication in one app, with a daily score that nudges you to eat better. Offline, no account.",
            "es": "Calorías, macros, micronutrientes, ayuno, agua y medicamentos en una sola app, con una nota diaria que motiva a comer mejor. Sin conexión y sin cuenta."}),
- dict(id="finance", nome="Vareio Finance", site="https://ismaeldf.github.io/vareio-finance/",
+ dict(id="finance", nome="Vareio Finance", site="https://vareioapp.github.io/vareio-finance-site/",
       loja=None, pag={"pt": "", "en": "", "es": ""},
       tag={"pt": "Seu dinheiro em caixinhas", "en": "Your money in envelopes", "es": "Tu dinero en sobres"},
       txt={"pt": "Separe o dinheiro por objetivo, acompanhe contas, parcelas e faturas e veja quanto sobra nos próximos meses. Sem cadastro, sem anúncios e sem coleta de dados.",
