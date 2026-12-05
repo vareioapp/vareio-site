@@ -19,6 +19,19 @@ def letreiro(cor, pingo):
             '<circle cx="241" cy="40" r="20"/>'                       # o
             f'</g><circle cx="203" cy="4" r="5.2" fill="{pingo}"/>')
 
+def letreiro_unido(cor, ponto):
+    """Letreiro em que o V é o próprio símbolo (V que conclui + ponto de meta)."""
+    return (f'<g fill="none" stroke="{cor}" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round">'
+            '<path d="M5 20 L27 60 L54.6 15.9"/>'                     # V do símbolo
+            '<g transform="translate(16 0)">'
+            '<circle cx="71" cy="40" r="20"/><path d="M91 20 V60"/>'
+            '<path d="M111 60 V20 M111 38 Q111 20 129 20"/>'
+            '<path d="M143 40 H183 A20 20 0 1 0 178.3 52.9"/>'
+            '<path d="M203 22 V60"/>'
+            '<circle cx="241" cy="40" r="20"/></g>'
+            f'</g><circle cx="219" cy="4" r="5.2" fill="{cor}"/>'
+            f'<circle cx="63.4" cy="4.6" r="6.4" fill="{ponto}"/>')
+
 def svg(nome, w, h, corpo, fundo=None, raio=0):
     bg = f'<rect width="{w}" height="{h}" rx="{raio}" fill="{fundo}"/>' if fundo else ""
     open(nome, "w").write(
@@ -47,3 +60,5 @@ svg("vareio-simbolo-mono-branco.svg", 64, 64, simbolo("#FFFFFF", "#FFFFFF"))
 icone = f'<g transform="translate(85 112) scale(5)">{simbolo(CLARO, CIANO_ESC)}</g>'
 svg("vareio-icone.svg", 512, 512, icone, MARINHO, 112)
 svg("vareio-icone-quadrado.svg", 512, 512, icone, MARINHO, 0)
+svg("vareio-logo-unido.svg", 290, 78, f'<g transform="translate(4 8)">{letreiro_unido(MARINHO, CIANO)}</g>')
+svg("vareio-logo-unido-escuro.svg", 290, 78, f'<g transform="translate(4 8)">{letreiro_unido(CLARO, CIANO_ESC)}</g>')

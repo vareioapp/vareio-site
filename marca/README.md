@@ -12,7 +12,8 @@ Letreiro "vareio" desenhado em traços (não depende de fonte).
 | Fundo claro | `#F3F4F8` | Fundo sugerido |
 | Fundo escuro | `#0C101C` | Fundo sugerido |
 
-Arquivos: `vareio-logo-horizontal*` (principal), `vareio-logo-vertical*`, `vareio-simbolo*`,
+Arquivos: `vareio-logo-unido*` (**logo principal**: o V do símbolo é a primeira letra de "vareio"),
+`vareio-logo-horizontal*` (símbolo ao lado da palavra, uso secundário), `vareio-logo-vertical*`, `vareio-simbolo*`,
 `vareio-letreiro`, `vareio-icone*` (avatar e favicon), versões `-escuro` para fundo escuro e
 `-mono-*` para uma cor só. PNGs em `png/` (fundo transparente, exceto os ícones).
 
