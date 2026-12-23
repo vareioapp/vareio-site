@@ -2,7 +2,7 @@
 """Gera o site institucional da Vareio Tecnologia (index/en/es.html).
     python3 gerar.py"""
 import html
-EMAIL = "vareioapp@gmail.com"
+EMAIL = "contato@vareio.app"
 APPS = [
  dict(id="quest", nome="Vareio Quest", site="https://vareioapp.github.io/vareio-quest-site/",
       loja="https://apps.apple.com/app/id6814985636", pag={"pt": "", "en": "en.html", "es": "es.html"},
