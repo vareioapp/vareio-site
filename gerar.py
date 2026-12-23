@@ -140,7 +140,7 @@ def pagina(idi):
 </div></section>
 </main>
 <footer><div class="wrap">
-  <b>VAREIO TECNOLOGIA LTDA</b> · Brasil<br>
+  <b>VAREIO TECNOLOGIA LTDA</b> · CNPJ 68.726.002/0001-04 · Brasil<br>
   © 2026 Vareio Tecnologia Ltda.
 </div></footer>
 </body>
